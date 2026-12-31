@@ -1,0 +1,10 @@
+{
+  "name": "ghosteck",
+  "version": "1.0.0",
+  "description": "Pustaka WhatsApp GHOSTECK, turunan dari @aldy11/baileys",
+  "main": "index.js",
+  "license": "MIT",
+  "dependencies": {
+    "@aldy11/baileys": "2.1.3"
+  }
+}
