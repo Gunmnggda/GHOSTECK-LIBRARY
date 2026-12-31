@@ -8,8 +8,7 @@ Perangkat tertaut akan memakai nama `GHOSTECK`.
 
 Ganti USERNAME dengan akun GitHub pemilik pustaka:
 
-    npm install https://github.com/USERNAME/ghosteck/archive/refs/heads/main.tar.gz
-
+    npm install https://github.com/Gunmnggda/GHOSTECK-LIBRARY/archive/refs/heads/main.tar.gz
 Butuh Node.js 20 ke atas.
 
 ## Contoh bot (simpan sebagai bot.js, jalankan: node bot.js 628xxxxxxxxxx)
